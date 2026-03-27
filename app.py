@@ -9,7 +9,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-WHATSAPP_NUMBER = "6281234567890"  # ganti nomor Anda
+WHATSAPP_NUMBER = "6283183959049"  # ganti nomor Anda
 WHATSAPP_MESSAGE = "Halo, saya tertarik dengan layanan Putra Minang Travel. Mohon info perjalanan dan ketersediaannya."
 WA_LINK = f"https://wa.me/{WHATSAPP_NUMBER}?text={WHATSAPP_MESSAGE.replace(' ', '%20')}"
 ACTIVE_PAGE = "Home"
