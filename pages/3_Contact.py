@@ -2,7 +2,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Contact", page_icon="📩", layout="wide")
 
-WHATSAPP_NUMBER = "6281234567890"
+WHATSAPP_NUMBER = "6283183959049"
 WHATSAPP_MESSAGE = "Halo, saya ingin tanya layanan Putra Minang Travel."
 WA_LINK = f"https://wa.me/{WHATSAPP_NUMBER}?text={WHATSAPP_MESSAGE.replace(' ', '%20')}"
 
